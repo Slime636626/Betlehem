@@ -1,0 +1,26 @@
+# Tajné údaje a lokálna konfigurácia
+config.py
+esp32_firmware/secrets.h
+tinytuya.json
+devices.json
+devices_updated.json
+tuya-raw.json
+snapshot.json
+
+# Python prostredie a cache
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+betlehem_logs/
+
+# Staršie / pomocné lokálne skripty
+auto_svetlo.py
+betlehem_main.py
+ovladanie.py
+test_zariadeni.py
+zasuvka_mobil.py
+
+# OS / editor
+.DS_Store
+*.swp
